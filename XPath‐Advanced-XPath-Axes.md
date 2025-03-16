@@ -1,4 +1,4 @@
-
+# Introduction
 XPath axes allow navigation between nodes in the XML/HTML DOM. They help traverse the document structure in different directions, such as parent, child, sibling, and ancestor. Below is a simple yet realistic HTML snippet followed by explanations of commonly used XPath axes.
 
 
